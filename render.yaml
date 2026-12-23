@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: kyro
+    runtime: docker
+    plan: standard
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /otta/v1/health
